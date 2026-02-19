@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXComboBox?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="700.0" prefWidth="1360.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.signUp.SignUpController">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="679.0" layoutX="12.0" layoutY="7.0" stroke="BLACK" strokeType="INSIDE" width="477.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="679.0" layoutX="507.0" layoutY="8.0" stroke="BLACK" strokeType="INSIDE" width="837.0" />
+      <Label layoutX="520.0" layoutY="14.0" prefHeight="81.0" prefWidth="589.0" text="Sign Up">
+         <font>
+            <Font name="System Bold" size="40.0" />
+         </font>
+      </Label>
+      <Label layoutX="520.0" layoutY="83.0" prefHeight="50.0" prefWidth="276.0" text="Create Your Staff Account">
+         <font>
+            <Font size="21.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblFullName" layoutX="521.0" layoutY="144.0" prefHeight="36.0" prefWidth="276.0" text="Full Name">
+         <font>
+            <Font name="Baloo" size="21.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtFullName" layoutX="520.0" layoutY="188.0" prefHeight="36.0" prefWidth="408.0" promptText="Enter Your Name">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </TextField>
+      <Label fx:id="lblEmailAddress" layoutX="987.0" layoutY="144.0" prefHeight="36.0" prefWidth="276.0" text="Email Address">
+         <font>
+            <Font name="Baloo" size="21.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtEmailAddress" layoutX="983.0" layoutY="188.0" prefHeight="36.0" prefWidth="342.0" />
+      <TextField fx:id="txtPhoneNumber" layoutX="520.0" layoutY="321.0" prefHeight="36.0" prefWidth="408.0" />
+      <Label fx:id="lblPhoneNumber" layoutX="519.0" layoutY="254.0" prefHeight="36.0" prefWidth="276.0" text="Phone Number">
+         <font>
+            <Font name="Baloo" size="21.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblRole" layoutX="976.0" layoutY="264.0" prefHeight="36.0" prefWidth="276.0" text="ROle">
+         <font>
+            <Font name="Baloo" size="21.0" />
+         </font>
+      </Label>
+      <JFXComboBox fx:id="cmbRole" layoutX="969.0" layoutY="310.0" prefHeight="36.0" prefWidth="342.0" />
+      <Label fx:id="lblUserName" layoutX="519.0" layoutY="376.0" prefHeight="36.0" prefWidth="276.0" text="User Name">
+         <font>
+            <Font name="Baloo" size="21.0" />
+         </font>
+         <opaqueInsets>
+            <Insets top="-8.0" />
+         </opaqueInsets>
+      </Label>
+      <TextField fx:id="txtUserName" layoutX="520.0" layoutY="427.0" prefHeight="36.0" prefWidth="408.0" />
+      <Label layoutX="979.0" layoutY="371.0" prefHeight="36.0" prefWidth="276.0" text="Password">
+         <font>
+            <Font name="Baloo" size="21.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtPassword" layoutX="976.0" layoutY="424.0" prefHeight="36.0" prefWidth="342.0" />
+      <Label layoutX="521.0" layoutY="478.0" prefHeight="36.0" prefWidth="276.0" text="Confirm Password">
+         <font>
+            <Font name="Baloo" size="21.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtConfirmPassword" layoutX="521.0" layoutY="534.0" prefHeight="36.0" prefWidth="408.0" />
+      <Circle fill="DODGERBLUE" layoutX="1301.0" layoutY="47.0" radius="35.0" stroke="BLACK" strokeType="INSIDE" />
+   </children>
+</AnchorPane>
