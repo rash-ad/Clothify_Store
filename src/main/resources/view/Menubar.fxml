@@ -12,7 +12,7 @@
 <?import javafx.scene.shape.Rectangle?>
 <?import javafx.scene.text.Font?>
 
-<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DashboardController">
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.MenubarController">
     <children>
         <AnchorPane prefHeight="200.0" prefWidth="200.0">
             <children>
@@ -20,18 +20,18 @@
                     <left>
                         <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
                             <children>
-                                <AnchorPane accessibleText="h" prefHeight="600.0" prefWidth="227.0" style="-fx-background-color: #296374;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="1.0" AnchorPane.topAnchor="0.0">
+                                <AnchorPane accessibleText="h" prefHeight="600.0" prefWidth="243.0" style="-fx-background-color: #296374;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="0.0">
                                     <children>
                                         <AnchorPane layoutY="14.0" prefHeight="69.0" prefWidth="200.0" style="-fx-background-color: 7132CA;" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
                                             <children>
-                                                <Label alignment="CENTER" layoutX="31.0" layoutY="10.0" prefHeight="39.0" prefWidth="152.0" text="Clothify" textFill="#fff6f6">
+                                                <Label alignment="CENTER" layoutX="63.0" layoutY="10.0" prefHeight="39.0" prefWidth="152.0" text="Clothify" textFill="#fff6f6">
                                                     <font>
                                                         <Font name="System Bold" size="33.0" />
                                                     </font>
                                                 </Label>
                                             </children>
                                         </AnchorPane>
-                                        <Button fx:id="btnDashboard" layoutY="137.0" mnemonicParsing="false" prefHeight="44.0" prefWidth="243.0" style="-fx-background-color: #FFD400;" text="Dashboard">
+                                        <Button fx:id="btnDashboard" layoutY="137.0" mnemonicParsing="false" onAction="#btnDashboardOnAction" prefHeight="44.0" prefWidth="252.0" style="-fx-background-color: #FFD400;" text="Dashboard">
                                             <cursor>
                                                 <Cursor fx:constant="HAND" />
                                             </cursor>
@@ -45,18 +45,18 @@
                                        </color>
                                     </DropShadow>
                                  </effect></Button>
-                                        <Button fx:id="btnProducts" layoutY="202.0" mnemonicParsing="false" prefHeight="44.0" prefWidth="243.0" style="-fx-background-color: #FFD400;" text="Products">
+                                        <Button fx:id="btnProducts" layoutY="202.0" mnemonicParsing="false" onAction="#btnProductsOnAction" prefHeight="44.0" prefWidth="253.0" style="-fx-background-color: #FFD400;" text="Products">
                                             <cursor>
                                                 <Cursor fx:constant="HAND" />
                                             </cursor>
                                             <font>
                                                 <Font name="Arial" size="22.0" />
                                             </font></Button>
-                                        <Button fx:id="btnCategories" layoutY="263.0" mnemonicParsing="false" prefHeight="44.0" prefWidth="242.0" style="-fx-background-color: #FFD400;" text="Categories">
+                                        <Button fx:id="btnCategories" layoutY="263.0" mnemonicParsing="false" onAction="#btnCategoriesOnAction" prefHeight="44.0" prefWidth="252.0" style="-fx-background-color: #FFD400;" text="Categories">
                                             <font>
                                                 <Font name="Arial" size="22.0" />
                                             </font></Button>
-                                        <Button fx:id="btnOrders" layoutX="-1.0" layoutY="324.0" mnemonicParsing="false" prefHeight="44.0" prefWidth="244.0" style="-fx-background-color: #FFD400;" text="Orders">
+                                        <Button fx:id="btnOrders" layoutX="-1.0" layoutY="324.0" mnemonicParsing="false" onAction="#btnOrdersOnAction" prefHeight="44.0" prefWidth="255.0" style="-fx-background-color: #FFD400;" text="Orders">
                                             <font>
                                                 <Font name="Arial" size="22.0" />
                                             </font></Button>
@@ -68,7 +68,7 @@
                         </AnchorPane>
                     </left>
                     <center>
-                        <AnchorPane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: white;" styleClass="menu-item" BorderPane.alignment="CENTER" />
+                        <AnchorPane fx:id="mainRoot" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: white;" styleClass="menu-item" BorderPane.alignment="CENTER" />
                     </center>
                 </BorderPane>
             </children>
