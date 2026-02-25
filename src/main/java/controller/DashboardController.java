@@ -22,9 +22,4 @@ public class DashboardController {
     @FXML
     private TableView<?> tbleOrders;
 
-    public void btnProductsOnAction(ActionEvent actionEvent) {
-    }
-
-    public void btnCategoriesOnAction(ActionEvent actionEvent) {
-    }
 }
