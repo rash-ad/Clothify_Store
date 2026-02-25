@@ -8,10 +8,9 @@
 <?import javafx.scene.shape.Rectangle?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="1380.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="862.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
    <children>
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#c3cfda" height="67.0" stroke="BLACK" strokeType="INSIDE" width="1380.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="67.0" stroke="BLACK" strokeType="INSIDE" width="1330.0" />
       <Label fx:id="lblDashboard" layoutX="2.0" prefHeight="67.0" prefWidth="288.0" text="Dashboard">
          <font>
             <Font name="System Bold" size="33.0" />
@@ -21,7 +20,7 @@
       <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="95.0" layoutX="33.0" layoutY="102.0" stroke="BLACK" strokeType="INSIDE" width="227.0" />
       <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="95.0" layoutX="291.0" layoutY="102.0" stroke="BLACK" strokeType="INSIDE" width="227.0" />
       <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="95.0" layoutX="550.0" layoutY="102.0" stroke="BLACK" strokeType="INSIDE" width="227.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="95.0" layoutX="811.0" layoutY="103.0" stroke="BLACK" strokeType="INSIDE" width="534.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="95.0" layoutX="811.0" layoutY="103.0" stroke="BLACK" strokeType="INSIDE" width="449.0" />
       <Label fx:id="lblProductQty" layoutX="112.0" layoutY="117.0" prefHeight="41.0" prefWidth="129.0" text="0000">
          <font>
             <Font size="30.0" />

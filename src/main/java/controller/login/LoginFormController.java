@@ -7,5 +7,6 @@ public class LoginFormController {
     }
 
     public void label(ActionEvent actionEvent) {
+
     }
 }
