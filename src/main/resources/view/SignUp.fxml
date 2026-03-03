@@ -14,7 +14,7 @@
 
 <AnchorPane prefHeight="700.0" prefWidth="1360.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.signUp.SignUpController">
    <children>
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="679.0" layoutX="12.0" layoutY="7.0" stroke="BLACK" strokeType="INSIDE" width="477.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="679.0" layoutX="12.0" layoutY="7.0" stroke="BLACK" strokeType="INSIDE" width="477.0" />
       <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="679.0" layoutX="507.0" layoutY="8.0" stroke="BLACK" strokeType="INSIDE" width="837.0" />
       <Label layoutX="520.0" layoutY="14.0" prefHeight="81.0" prefWidth="589.0" text="Sign Up">
          <font>
@@ -44,7 +44,7 @@
             <Font name="Baloo" size="21.0" />
          </font>
       </Label>
-      <TextField fx:id="txtEmailAddress" layoutX="983.0" layoutY="188.0" prefHeight="36.0" prefWidth="342.0" promptText="abc@ecxample.com" />
+      <TextField fx:id="txtEmailAddress" layoutX="983.0" layoutY="188.0" prefHeight="36.0" prefWidth="342.0" promptText="abc@example.com" />
       <TextField fx:id="txtPhoneNumber" layoutX="520.0" layoutY="293.0" prefHeight="36.0" prefWidth="408.0" promptText="phone number " />
       <Label fx:id="lblPhoneNumber" layoutX="519.0" layoutY="241.0" prefHeight="36.0" prefWidth="276.0" text="Phone Number">
          <font>
@@ -78,7 +78,7 @@
       </Label>
       <TextField fx:id="txtConfirmPassword" layoutX="521.0" layoutY="534.0" prefHeight="36.0" prefWidth="408.0" promptText="Cnfirm your Password" />
       <Circle fill="DODGERBLUE" layoutX="1301.0" layoutY="47.0" radius="35.0" stroke="BLACK" strokeType="INSIDE" />
-      <JFXButton fx:id="btnSignUp" ellipsisString="20" layoutX="769.0" layoutY="601.0" prefHeight="36.0" prefWidth="436.0" style="-fx-background-color: yellow;" text="Sign Up">
+      <JFXButton fx:id="btnSignUp" ellipsisString="20" layoutX="742.0" layoutY="599.0" prefHeight="36.0" prefWidth="398.0" style="-fx-background-color: yellow;" text="Sign Up">
          <font>
             <Font name="System Bold" size="27.0" />
          </font>
