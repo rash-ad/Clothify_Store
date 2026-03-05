@@ -20,7 +20,7 @@
                     <left>
                         <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
                             <children>
-                                <AnchorPane accessibleText="h" prefHeight="600.0" prefWidth="254.0" style="-fx-background-color: #296374;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="-6.0" AnchorPane.topAnchor="0.0">
+                                <AnchorPane accessibleText="h" prefHeight="600.0" prefWidth="254.0" style="-fx-background-color: #296374;" stylesheets="@../css/style.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="-6.0" AnchorPane.topAnchor="0.0">
                                     <children>
                                         <Button fx:id="btnDashboard" layoutX="-1.0" layoutY="104.0" mnemonicParsing="false" onAction="#btnDashboardOnAction" prefHeight="5.0" prefWidth="252.0" style="-fx-background-color: #FFD400;" text="Dashboard">
                                             <cursor>
@@ -85,7 +85,7 @@
                     <center>
                         <AnchorPane fx:id="mainRoot" prefHeight="600.0" prefWidth="862.0" style="-fx-background-color: white;" styleClass="menu-item" BorderPane.alignment="CENTER">
                      <children>
-                        <AnchorPane fx:id="AnchorPaneNavigation" layoutX="2.0" layoutY="2.0" prefHeight="600.0" prefWidth="862.0" />
+                        <AnchorPane fx:id="AnchorPaneNavigation" layoutX="2.0" layoutY="2.0" prefHeight="600.0" prefWidth="871.0" />
                      </children></AnchorPane>
                     </center>
                 </BorderPane>
