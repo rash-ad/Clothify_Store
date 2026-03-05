@@ -1,4 +1,4 @@
 package service.custom.Impl;
 
-public class ProductRepository {
+public class ProductServiceimpl {
 }
